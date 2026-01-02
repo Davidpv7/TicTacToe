@@ -1,0 +1,24 @@
+.main-square-section{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    width: 225px;
+    margin: auto;
+    line-height: 75px;
+    cursor: pointer;
+    margin-bottom: 40px;
+}
+
+.main-section{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+.square{
+    width: 75px;
+    height: 75px;
+    border: 2px solid;
+}
+
+button:disabled {
+    cursor: not-allowed;
+};
